@@ -1,0 +1,20 @@
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    margin: 2rem 10rem;
+}
+
+.link {
+    text-decoration: none;
+}
+
+.nav-conduit .link {
+    font-size: 22px;
+    color: #5CB86B;
+    font-weight: bold;
+}
+
+.nav-links .link {
+    margin-left: 10px;
+    color: #A1A3A1;
+}

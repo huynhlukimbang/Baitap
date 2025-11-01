@@ -1,0 +1,60 @@
+.home-conduit {
+    font-size: 22px;
+    text-align: center;
+    border: 1px solid #5CB85C;
+    background-color: #5CB85C;
+    color: #FFFFFF;
+    margin-bottom: 2rem;
+}
+
+.home-conduit p {
+    margin-top: -1.5rem;
+}
+
+.home-loading {
+    /* margin-top: 1rem; */
+    display: flex;
+    justify-content: space-between;
+    margin: 0 10rem;
+    font-size: 14px;
+}
+
+.home-tags {
+    border: 1px solid #F3F3F3;
+    background-color: #F3F3F3;
+    padding-right: 12rem;
+    margin-bottom: 4.5rem;
+}
+
+.home-tags p {
+    margin: 0;
+    padding: 0;
+    text-align: left;
+    line-height: 1.5;
+    margin-left: 10px;
+
+}
+
+.home-feed,
+.home-your {
+    display: flex;
+}
+
+
+
+.home-your__your {
+    color: #A1A3A1;
+    margin-right: 1rem;
+}
+
+.home-your__global {
+    border-bottom: 2px solid #5CB85C;
+    /* margin-right: 1rem; */
+    margin-bottom: 4.5rem;
+    color: #5CB85C;
+    padding: 0 1rem;
+}
+
+.home-articles {
+    margin-top: 2rem;
+}
